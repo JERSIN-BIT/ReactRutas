@@ -1,0 +1,13 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+button{
+    margin: 5px;
+    padding: 8px 15px;
+}
+
+img{
+    margin-top: 10px;
+}

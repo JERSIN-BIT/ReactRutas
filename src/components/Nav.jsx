@@ -12,13 +12,31 @@ function Nav () {
 
    }
 
+   const irPaisaje= () =>{
+
+      navigate ('/paisaje')
+
+   }
+
+   const irPlaya= () =>{
+
+      navigate ('/playa')
+
+   }
+
    return (
         <div className='nav'>
 
-            <h2> Este es el componente Nav</h2>
-
+            <h2>Menú Principal</h2>
             <button onClick={irContact}>Ir a Contacto</button>
+
+            <button onClick={irPaisaje}>Ir a Paisaje</button>
+
+            <button onClick={irPlaya}>Ir a Playa</button>
+
+            
         </div>
+        
     )
 
 }
